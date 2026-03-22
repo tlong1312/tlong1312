@@ -1,12 +1,12 @@
 # Hi there, I am Dang Tieu Long!
 
-[cite_start]I am a final-year Software Engineering student at Saigon University [cite: 5, 8][cite_start], actively seeking a Fresher or Internship position[cite: 5]. [cite_start]I am eager to apply my hands-on experience in the Spring Boot ecosystem, caching, and database optimization to build scalable systems[cite: 6].
+I am a final-year Software Engineering student at Saigon University, actively seeking a Fresher or Internship position. I am eager to apply my hands-on experience in the Spring Boot ecosystem, caching, and database optimization to build scalable systems.
 
 ### About Me
-- [cite_start]Education: Software Engineering at Saigon University[cite: 8].
+- Education: Software Engineering at Saigon University.
 - Focus: Backend architecture, RESTful APIs, and database optimization.
-- [cite_start]Currently Learning: RAG-based Chatbots using Spring AI and PostgreSQL (pgvector)[cite: 22].
-- [cite_start]Contact: dangtieulong362@gmail.com [cite: 1]
+- Currently Learning: RAG-based Chatbots using Spring AI and PostgreSQL (pgvector).
+- Contact: dangtieulong362@gmail.com
 
 ### Tech Stack
 **Languages & Frameworks**
@@ -26,14 +26,14 @@
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 
 ### Highlighted Projects
-[cite_start]**Tour Booking System (Personal Project)** [cite: 19]
-- [cite_start]Built an intelligent RAG-based Chatbot using Spring AI and PostgreSQL (pgvector) with HNSW indexing[cite: 22].
-- [cite_start]Implemented Redis-based distributed locks to prevent double-booking[cite: 23].
-- [cite_start]Integrated RabbitMQ for asynchronous email processing to reduce API latency[cite: 24].
+**Tour Booking System (Personal Project)**
+- Built an intelligent RAG-based Chatbot using Spring AI and PostgreSQL (pgvector) with HNSW indexing.
+- Implemented Redis-based distributed locks to prevent double-booking.
+- Integrated RabbitMQ for asynchronous email processing to reduce API latency.
 
-[cite_start]**Social Network Application (Group Project)** [cite: 30]
-- [cite_start]Developed robust RESTful APIs with secure authentication using Spring Security and JWT[cite: 33, 34].
-- [cite_start]Implemented real-time notifications via Spring WebSocket and STOMP protocol[cite: 37].
+**Social Network Application (Group Project)**
+- Developed robust RESTful APIs with secure authentication using Spring Security and JWT.
+- Implemented real-time notifications via Spring WebSocket and STOMP protocol.
 
 ### GitHub Stats
 <p align="left">
