@@ -34,9 +34,3 @@ I am a final-year Software Engineering student at Saigon University, actively se
 **Social Network Application (Group Project)**
 - Developed robust RESTful APIs with secure authentication using Spring Security and JWT.
 - Implemented real-time notifications via Spring WebSocket and STOMP protocol.
-
-### GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=tlong1312&show_icons=false&theme=transparent&hide_border=true&title_color=1F8ACB&text_color=434D56&hide_rank=true" alt="Dang Tieu Long GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tlong1312&layout=compact&theme=transparent&hide_border=true&title_color=1F8ACB&text_color=434D56" alt="Top Languages" />
-</p>
